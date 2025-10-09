@@ -20,8 +20,8 @@ $sqlQuery = "INSERT INTO user_table
 $result = $connection->query($sqlQuery);
 
 if ($result) {
-    echo json_encode(array("success" => true));
+    echo json_encode(array("success" => true, "message" => "Distributor created successfully"));
 } else {
-    echo json_encode(array("success" => false));
+    echo json_encode(array("success" => false, "message" => "Error creating distributor"));
 }
 ?>
